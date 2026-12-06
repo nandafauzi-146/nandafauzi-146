@@ -41,7 +41,10 @@
 <h2 align="center">Contributions</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnandafauzi-146%2Fnandafauzi-146%2Fmain%2Fcontributions.json&style=for-the-badge&logo=github&logoColor=white" alt="Contributions" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nandafauzi-146/nandafauzi-146/output/github-snake-dark.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/nandafauzi-146/nandafauzi-146/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
