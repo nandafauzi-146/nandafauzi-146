@@ -1,6 +1,6 @@
 # 👋 Hello, World! I'm Nanda Fauzi
 
-### Information Systems Student | Junior Full Stack Developer | Software Development Enthusiast
+### Information Systems | Junior Full Stack Developer | Software Development Enthusiast
 
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&width=650&lines=Information+Systems+Student;Junior+Full+Stack+Web+Developer;Laravel+%7C+PHP+%7C+JavaScript;Building+Digital+Solutions;Software+Engineering+Enthusiast;Always+Learning+and+Growing" alt="Typing SVG" />
@@ -122,23 +122,6 @@ I believe that successful software development starts with understanding the pro
 
 ---
 
-
-## 🏗️ Development Philosophy
-
-My approach to software development is based on several important principles:
-
-- **Clean Code:** Writing readable, structured, and maintainable code.
-- **Problem Solving:** Understanding real-world problems before implementing technical solutions.
-- **User-Centered Design:** Creating applications that are intuitive and easy to use.
-- **Systematic Development:** Following structured development processes and software engineering principles.
-- **Database Integrity:** Designing reliable database structures and relationships.
-- **Scalability:** Considering future improvements when designing applications.
-- **Security:** Understanding the importance of authentication, authorization, and secure data handling.
-- **Continuous Learning:** Staying curious and continuously exploring new technologies.
-- **Efficiency:** Building solutions that simplify workflows and improve productivity.
-
----
-
 ## 🌱 Currently Learning & Improving
 
 I'm continuously improving my technical knowledge and development capabilities in:
@@ -192,18 +175,4 @@ Feel free to reach out, explore my work, or collaborate on interesting projects.
   <a href="https://www.instagram.com/doellz_/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-</p>
-
----
-
-## ✨ A Little Reminder
-
-> "Great things are built one line of code at a time. Keep learning, keep building, and never stop improving."
-
-<p align="center">
-  <b>Thanks for visiting my GitHub profile! 🚀</b>
-</p>
-
-<p align="center">
-  <i>Building skills today, creating better solutions tomorrow.</i>
 </p>
