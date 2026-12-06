@@ -1,12 +1,12 @@
-# 👋 Hello, World! I'm Nanda Fauzi
+<h1 align="center">Hello, World! I'm Nanda Fauzi</h1>
 
-### Information Systems | Junior Full Stack Developer | Software Development Enthusiast
+<h3 align="center">Information Systems | Junior Full Stack Developer | Software Development Enthusiast</h3>
 
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&width=650&lines=Information+Systems+Student;Junior+Full+Stack+Web+Developer;Laravel+%7C+PHP+%7C+JavaScript;Building+Digital+Solutions;Software+Engineering+Enthusiast;Always+Learning+and+Growing" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Information+Systems+Student;Junior+Full+Stack+Web+Developer;Laravel+%7C+PHP+%7C+JavaScript;Building+Digital+Solutions;Software+Engineering+Enthusiast;Always+Learning+and+Growing" alt="Typing SVG" />
 </p>
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/nandafauzi-146">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
@@ -17,60 +17,71 @@
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
-    
-    
-# Welcome to my GitHub profile!
 
-I'm **Nanda Fauzi**, an Information Systems, strong interest in software engineering, full-stack web development, information systems analysis, and technology-driven business solutions.
+<h2 align="center">Welcome to my GitHub profile!</h2>
 
-Throughout my learning and development journey, I have worked on various projects, including business management systems, financial applications, car rental websites, point-of-sale systems, tourism ticketing platforms, and IoT-based monitoring applications.
+<p align="center">
+  I'm <b>Nanda Fauzi</b>, an Information Systems student with a strong interest in software engineering, full-stack web development, information systems analysis, and technology-driven business solutions.
+</p>
 
-I enjoy combining technical knowledge with business process understanding to build applications that are not only functional but also efficient, scalable, maintainable, and user-friendly.
+<p align="center">
+  Throughout my learning and development journey, I have worked on various projects, including business management systems, financial applications, car rental websites, point-of-sale systems, tourism ticketing platforms, and IoT-based monitoring applications.
+</p>
 
-I believe that successful software development starts with understanding the problem, analyzing user requirements, designing an effective system, and implementing the right technology to deliver meaningful solutions.
+<p align="center">
+  I enjoy combining technical knowledge with business process understanding to build applications that are not only functional but also efficient, scalable, maintainable, and user-friendly.
+</p>
+
+<p align="center">
+  I believe that successful software development starts with understanding the problem, analyzing user requirements, designing an effective system, and implementing the right technology to deliver meaningful solutions.
+</p>
 
 ---
 
-## 💻 Technical Skills
+<h2 align="center">Contributions</h2>
 
-### Programming Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=php,js,html,css,python,java" alt="Programming Languages"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/389-Contributions%20in%20the%20last%20year-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Contributions" />
 </p>
 
-### Frameworks & Libraries
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=laravel,nextjs,react,jquery,bootstrap,tailwind" alt="Frameworks and Libraries"/>
+<p align="center">
+  <img src="https://ghchart.rshah.org/2ea44f/nandafauzi-146" alt="Contribution Graph" width="90%" />
 </p>
 
-### Database Management
+---
 
-<p align="left">
+<h2 align="center">GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nandafauzi-146&theme=tokyonight&hide_border=true&border_radius=12" alt="Streak Stats" />
+</p>
+
+---
+
+<h2 align="center">Technical Skills</h2>
+
+<h3 align="center">Programming Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,js,html,css,python,java,dart" alt="Programming Languages"/>
+</p>
+
+<h3 align="center">Frameworks & Libraries</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=laravel,nextjs,react,flutter,jquery,bootstrap,tailwind" alt="Frameworks and Libraries"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" alt="CodeIgniter" width="48" height="48"/>
+</p>
+
+<h3 align="center">Database Management</h3>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,postgresql" alt="Database Technologies"/>
 </p>
 
+<h3 align="center">Development Tools & Platforms</h3>
 
-### Development Tools & Platforms
-
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,arduino,linux" alt="Development Tools"/>
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=nandafauzi-146&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandafauzi-146&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nandafauzi-146&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nandafauzi-146&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg" alt="NetBeans" width="48" height="48"/>
 </p>
