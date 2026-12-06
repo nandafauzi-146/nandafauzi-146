@@ -31,22 +31,6 @@ I believe that successful software development starts with understanding the pro
 
 ---
 
-## 🚀 About Me
-
-- 🎓 Information Systems student at **Universitas Teknologi Yogyakarta (UTY)**.
-- 💻 Interested in Full Stack Development and Software Engineering.
-- 🌐 Focused on developing modern, responsive, and user-friendly web applications.
-- ⚙️ Primary development stack: **Laravel, PHP, MySQL, and JavaScript**.
-- 🔧 Experienced in developing Laravel-based business and management websites.
-- 🗄️ Interested in database design, database management, and system architecture.
-- 📊 Interested in information systems analysis, business processes, and digital transformation.
-- 🔌 Exploring Internet of Things (IoT) and hardware-to-web integration.
-- 🎨 Interested in UI/UX design and improving user experience.
-- 🔍 Enjoy solving technical problems through structured thinking and practical implementation.
-- 🌱 Continuously learning React.js, Next.js, REST API development, and modern software engineering practices.
-- 🤝 Open to collaboration, internship opportunities, freelance projects, and professional networking.
-- 🎯 Motivated to continuously improve my technical skills and create impactful digital solutions.
-
 ## 💻 Technical Skills
 
 ### Programming Languages
