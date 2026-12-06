@@ -8,13 +8,15 @@
 
 <p align="left">
   <a href="https://github.com/nandafauzi-146">
-    <img src="https://img.shields.io/badge/GitHub-nandafauzi--146-181717?style=flat&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/nandafauzi-dev/">
-    <img src="https://img.shields.io/badge/LinkedIn-Nanda%20Fauzi-0A66C2?style=flat&logo=linkedin" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://www.instagram.com/doellz_/">
-    <img src="https://img.shields.io/badge/Instagram-@doellz__-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</p>
     
     
 # Welcome to my GitHub profile!
@@ -71,25 +73,4 @@ I believe that successful software development starts with understanding the pro
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=nandafauzi-146&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph"/>
-</p>
-
----
-
-
-## 🤝 Let's Connect!
-
-I'm always open to connecting with fellow developers, technology enthusiasts, recruiters, and professionals who share an interest in software development and information technology.
-
-Feel free to reach out, explore my work, or collaborate on interesting projects.
-
-<p align="left">
-  <a href="https://github.com/nandafauzi-146">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/nandafauzi-dev/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/doellz_/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
 </p>
