@@ -19,9 +19,7 @@
     
 # Welcome to my GitHub profile!
 
-I'm **Nanda Fauzi**, an Information Systems student at **Universitas Teknologi Yogyakarta** with a strong interest in software engineering, full-stack web development, information systems analysis, and technology-driven business solutions.
-
-I am passionate about designing, developing, and implementing web-based applications that solve real-world problems. My primary development focus is on **Laravel, PHP, MySQL, JavaScript, and modern web technologies**.
+I'm **Nanda Fauzi**, an Information Systems, strong interest in software engineering, full-stack web development, information systems analysis, and technology-driven business solutions.
 
 Throughout my learning and development journey, I have worked on various projects, including business management systems, financial applications, car rental websites, point-of-sale systems, tourism ticketing platforms, and IoT-based monitoring applications.
 
