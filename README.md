@@ -103,44 +103,6 @@ I believe that successful software development starts with understanding the pro
 
 ---
 
-## 🧠 Areas of Expertise & Interest
-
-| Area | Description |
-|---|---|
-| Full Stack Development | Building complete web applications from frontend to backend. |
-| Backend Development | Server-side logic, authentication, APIs, and database integration. |
-| Frontend Development | Responsive interfaces and user-friendly experiences. |
-| Laravel Development | MVC architecture, application logic, routing, and Eloquent ORM. |
-| Information Systems | Analyzing, designing, and developing information systems. |
-| Database Management | Database architecture, relationships, normalization, and data processing. |
-| System Analysis & Design | Requirements gathering, business process analysis, and system modeling. |
-| REST API Development | Building API-based communication between applications and services. |
-| Internet of Things | Integrating hardware, sensors, and web-based monitoring systems. |
-| UI/UX Design | Creating intuitive, accessible, and effective user experiences. |
-| Business Applications | Developing digital solutions for business operations and management. |
-| Software Engineering | Applying structured development practices and maintainable code principles. |
-
----
-
-## 🌱 Currently Learning & Improving
-
-I'm continuously improving my technical knowledge and development capabilities in:
-
-- Advanced Laravel Development.
-- Laravel MVC Architecture and Eloquent ORM.
-- RESTful API Design and Integration.
-- React.js and Next.js.
-- Modern JavaScript Development.
-- Database Optimization and Management.
-- Software Architecture and Design Patterns.
-- UI/UX Design Principles.
-- Software Testing and Debugging.
-- Web Application Deployment and Hosting.
-- Git and GitHub Workflow.
-- Clean Code and Software Development Best Practices.
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
