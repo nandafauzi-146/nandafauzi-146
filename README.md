@@ -41,11 +41,7 @@
 <h2 align="center">Contributions</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/389-Contributions%20in%20the%20last%20year-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Contributions" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/2ea44f/nandafauzi-146" alt="Contribution Graph" width="90%" />
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnandafauzi-146%2Fnandafauzi-146%2Fmain%2Fcontributions.json&style=for-the-badge&logo=github&logoColor=white" alt="Contributions" />
 </p>
 
 ---
