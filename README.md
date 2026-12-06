@@ -39,29 +39,11 @@ I believe that successful software development starts with understanding the pro
   <img src="https://skillicons.dev/icons?i=php,js,html,css,python,java" alt="Programming Languages"/>
 </p>
 
-| Technology | Description |
-|---|---|
-| PHP | Server-side programming and backend web development. |
-| JavaScript | Interactive web applications and dynamic user interfaces. |
-| HTML5 | Structuring modern web pages and application layouts. |
-| CSS3 | Styling, responsive layouts, and visual presentation. |
-| Python | Programming fundamentals and problem-solving exploration. |
-| Java | Object-oriented programming and desktop application development. |
-
 ### Frameworks & Libraries
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=laravel,nextjs,react,jquery,bootstrap,tailwind" alt="Frameworks and Libraries"/>
 </p>
-
-| Technology | Description |
-|---|---|
-| Laravel | MVC architecture, routing, controllers, Eloquent ORM, authentication, and web application development. |
-| React.js | Component-based user interface development. |
-| Next.js | Modern React-based web application development. |
-| jQuery | DOM manipulation, AJAX, and interactive web functionality. |
-| Bootstrap | Responsive frontend development. |
-| Tailwind CSS | Utility-first CSS styling and modern UI development. |
 
 ### Database Management
 
@@ -69,21 +51,12 @@ I believe that successful software development starts with understanding the pro
   <img src="https://skillicons.dev/icons?i=mysql,postgresql" alt="Database Technologies"/>
 </p>
 
-- **MySQL** – Relational database design, SQL queries, CRUD operations, database relationships, and data management.
-- **PostgreSQL** – Exploring relational database management and SQL.
 
 ### Development Tools & Platforms
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,arduino,linux" alt="Development Tools"/>
 </p>
-
-- **Git & GitHub** – Version control, repository management, and source code collaboration.
-- **Visual Studio Code** – Primary code editor.
-- **Postman** – REST API testing and development.
-- **Figma** – UI/UX design, wireframing, and prototyping.
-- **Arduino IDE** – ESP32 programming and embedded systems development.
-- **Linux / Terminal** – Command-line operations and development environments.
 
 ---
 
